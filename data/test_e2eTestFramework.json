@@ -1,0 +1,16 @@
+{
+  "data": [
+    {
+      "useEmail": "rahulshettyacademy",
+      "userPassword": "Learning@830$3mK2",
+      "productName" : "Blackberry",
+      "country" : "Ind"
+     },
+      {
+      "useEmail": "rahulshettyacadem",
+      "userPassword": "Learning@830$3mK2",
+      "productName" : "Nokia Egde",
+      "country" : "Ind"
+     }
+  ]
+}
