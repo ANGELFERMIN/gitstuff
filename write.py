@@ -7,3 +7,7 @@ with open('text.txt','r') as reader:
         for line in content:
             print(line)
     print(len(content))
+    #prueba1
+    #prueba2
+    #prueba3
+    #prueba4
